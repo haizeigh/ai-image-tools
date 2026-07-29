@@ -38,7 +38,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-zinc-800 dark:text-zinc-200">1. Introduction</h2>
             <p>
-              AI Image Tools ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website at <strong>img.aixiaot.com</strong>.
+              AI Image Tools ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website at <strong>aixiaot.com</strong>.
             </p>
           </section>
 

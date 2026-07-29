@@ -55,6 +55,8 @@ export default function Home() {
             <nav className="flex items-center gap-4 text-sm text-zinc-500">
               <a href="#tools" className="hover:text-zinc-700 dark:hover:text-zinc-300">{t(lang, 'nav.tools')}</a>
               <a href="#features" className="hover:text-zinc-700 dark:hover:text-zinc-300">{t(lang, 'nav.features')}</a>
+              <Link href="/about" className="hover:text-zinc-700 dark:hover:text-zinc-300">About</Link>
+              <Link href="/contact" className="hover:text-zinc-700 dark:hover:text-zinc-300">Contact</Link>
             </nav>
             <a href="mailto:support.img@aixiaot.com" className="hidden sm:inline-flex items-center gap-1 text-xs text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
               support.img@aixiaot.com
@@ -230,7 +232,10 @@ export default function Home() {
         <p>{t(lang, 'footer')}</p>
         <p className="mt-1 text-xs text-zinc-400/60">
           <Link href="/blog" className="hover:text-zinc-600 dark:hover:text-zinc-300 underline underline-offset-2 mr-3">Guides</Link>
+          <Link href="/about" className="hover:text-zinc-600 dark:hover:text-zinc-300 underline underline-offset-2 mr-3">About</Link>
+          <Link href="/contact" className="hover:text-zinc-600 dark:hover:text-zinc-300 underline underline-offset-2 mr-3">Contact</Link>
           <Link href="/privacy" className="hover:text-zinc-600 dark:hover:text-zinc-300 underline underline-offset-2 mr-3">Privacy Policy</Link>
+          <Link href="/terms" className="hover:text-zinc-600 dark:hover:text-zinc-300 underline underline-offset-2 mr-3">Terms</Link>
           <a href="https://github.com/haizeigh/ai-image-tools" target="_blank" rel="noopener noreferrer" className="hover:text-zinc-600 dark:hover:text-zinc-300 underline underline-offset-2 mr-3">
             AGPL v3 · GitHub
           </a>
