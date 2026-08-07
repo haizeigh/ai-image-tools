@@ -208,9 +208,10 @@ export default function WatermarkPage() {
                     color,
                     opacity,
                     cursor: 'move',
-                    textShadow: '0 1px 3px rgba(0,0,0,0.5)',
+                    textShadow: '0 1px 4px rgba(0,0,0,0.5)',
                     lineHeight: 1,
                     fontFamily: 'sans-serif',
+                    fontWeight: 'bold',
                   }}
                 >
                   {text}
