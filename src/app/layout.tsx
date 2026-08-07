@@ -23,6 +23,8 @@ export const metadata: Metadata = {
     "remove background from image",
     "image compressor",
     "image format converter",
+    "add watermark to image",
+    "text watermark online",
     "ID photo maker",
     "AI image upscaler",
     "free online image tools",

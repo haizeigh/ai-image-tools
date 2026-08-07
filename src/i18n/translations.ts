@@ -169,6 +169,18 @@ const translations: Record<string, DeepDict> = {
       tip3: 'For screenshots with small text, enlarge the image first using our Image Resizer tool',
       tip4: 'Select the correct language for better recognition',
     },
+    watermark: {
+      title: 'Add Watermark',
+      desc: 'Add a custom text watermark to your image. Adjust text, opacity, font size, and color, then drag to position. All processing runs locally in your browser.',
+      textLabel: 'Watermark Text',
+      textPlaceholder: 'Enter watermark text',
+      opacityLabel: 'Opacity',
+      fontSizeLabel: 'Font Size',
+      colorLabel: 'Color',
+      btn: 'Add Watermark',
+      processing: 'Adding watermark...',
+      download: 'Download Watermarked Image',
+    },
   },
 }
 
@@ -794,6 +806,18 @@ Object.assign(translations['zh-CN'], {
     algSmooth: '\u5e73\u6ed1 (\u53cc\u4e09\u6b21)', algPixel: '\u50cf\u7d20 (\u6700\u8fd1\u90bb)',
     originalSize: '\u539f\u59cb\u5c3a\u5bf8', btn: '\u653e\u5927 {scale}',
     processing: '\u653e\u5927\u4e2d...', download: '\u4e0b\u8f7d PNG',
+  },
+  watermark: {
+    title: '\u6dfb\u52a0\u6c34\u5370',
+    desc: '\u5728\u56fe\u7247\u4e0a\u6dfb\u52a0\u81ea\u5b9a\u4e49\u6587\u5b57\u6c34\u5370\u3002\u53ef\u8c03\u6574\u6587\u5b57\u5185\u5bb9\u3001\u900f\u660e\u5ea6\u3001\u5b57\u53f7\u548c\u989c\u8272\uff0c\u5e76\u62d6\u62fd\u5230\u4efb\u610f\u4f4d\u7f6e\u3002\u6240\u6709\u5904\u7406\u5728\u6d4f\u89c8\u5668\u672c\u5730\u5b8c\u6210\u3002',
+    textLabel: '\u6c34\u5370\u6587\u5b57',
+    textPlaceholder: '\u8f93\u5165\u6c34\u5370\u6587\u5b57',
+    opacityLabel: '\u900f\u660e\u5ea6',
+    fontSizeLabel: '\u5b57\u53f7',
+    colorLabel: '\u989c\u8272',
+    btn: '\u6dfb\u52a0\u6c34\u5370',
+    processing: '\u6b63\u5728\u6dfb\u52a0\u6c34\u5370...',
+    download: '\u4e0b\u8f7d\u5e26\u6c34\u5370\u56fe\u7247',
   },
 })
 
