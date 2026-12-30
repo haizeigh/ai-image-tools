@@ -83,3 +83,17 @@ npx vercel --prod
 ## Privacy
 
 All image processing happens entirely in your browser. **Files never leave your device.** Once you close the page, everything is gone.
+
+## 改动记录
+
+### 2026-12-30 — SEO 内容冲刺 + Cloudflare 加固（dsh@westwellwestwell-name1）
+- 博客 +6 篇长尾指南（200KB 压缩 / 社媒尺寸 / 证件照规格 / 免 PS 去背景 / PNG-JPG-WebP / 电商尺寸），全部带 FAQ JSON-LD 与 per-page metadata
+- 修复 sitemap 博客 URL 全缺失 + 列表页漏 2 篇旧文（现 26 URL / 15 篇）
+- Cloudflare：大陆全站屏蔽、探测路径拦截、静态资源 + HTML 30min 缓存；Crawler Hints 已开
+- AdSense 被拒（Low value content）→ 内容整改中，复审决策日 2027-02-27
+
+## 待办
+
+- [ ] 每周一从候选清单发 1~2 篇文章（清单在 项目总结.md；每周一 09:00 有提醒）（2026-12-30 提出）
+- [ ] Search Console 对 6 个新 URL"请求编入索引"（2026-12-30 提出，用户手动操作）
+- [ ] 2027-02-27 复审决策：看 Search Console 展示量，达标则 AdSense Request Review（2026-12-30 提出）
