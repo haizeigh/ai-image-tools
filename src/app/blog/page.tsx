@@ -15,6 +15,7 @@ const articles = [
   { path: '/blog/passport-photo-size-requirements', title: 'Passport & ID Photo Size Requirements by Country', desc: 'China 1/2 inch, US visa 51×51mm, EU 35×45mm, Japan 45×45mm — plus how to make a compliant photo at home.' },
   { path: '/blog/remove-background-without-photoshop', title: 'How to Remove a Background Without Photoshop (5 Free Methods)', desc: 'Browser AI, web apps, Canva, GIMP and slide-ware compared on quality, speed and privacy.' },
   { path: '/blog/png-vs-jpg-vs-webp', title: 'PNG vs JPG vs WebP: Which Image Format Should You Use', desc: 'Quality, transparency, file size and compatibility — the practical rules for picking the right format.' },
+  { path: '/blog/ecommerce-product-photo-sizes', title: 'Best Image Sizes for E-commerce Product Photos (Amazon, Shopify, eBay)', desc: 'Marketplace dimensions plus a local workflow: remove background, composite white, resize, compress.' },
 ]
 
 export default function BlogPage() {
